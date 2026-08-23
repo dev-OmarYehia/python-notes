@@ -1,0 +1,13 @@
+myName = "omar"
+country = "qatar"
+age = 10
+print(f"My name is {myName} and iam {age} years old.")
+if country == "Egypt" or country == "ksa":
+    print("I live in Egypt.")
+    if age >= 18:
+        print("I am an adult.")
+    else:
+        print("I am a minor.")
+else:
+    print("I do not live in Egypt.")
+
